@@ -8,7 +8,10 @@ Art.Foundation is essentially a stdlib for JavaScript. There is a lot of common 
   - unique object IDs
 - inspect - powerful tools to inspect objects
 - log - enhanced logging
-- enhanced array and plain-object manipulation
+- enhanced string, array and plain-object manipulation
 - RestClient with Promises
 - BinaryString - enhanced tools for manipulating binary strings
 - types - standardized object type detection and introspection
+- Webworker Rpc
+- Enhanced object equality
+- Enhanced object cloning
