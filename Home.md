@@ -6,6 +6,7 @@ Art.Foundation is essentially a stdlib for JavaScript. There is a lot of common 
   - `@getter ...` - easy ways to define getter, setters and property accessors.
   - `@classPathName` - easy ways to introspect the name and namespace path of any class or instance
   - unique object IDs
+  - ... and more
 - inspect - powerful tools to inspect objects
 - log - enhanced logging
 - enhanced string, array and plain-object manipulation
